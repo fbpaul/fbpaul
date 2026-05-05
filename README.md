@@ -4,7 +4,7 @@
 
 **AI/ML Engineer & Data Scientist** | **Fubon Financial Holdings**
 
-🎯 *Specializing in MLOps, Generative AI, and Financial Technology Innovation*
+*Specializing in Machine Learning, Generative AI, and Financial Technology Innovation*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fan-chih-tsai-a253ab224/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:tsaifannchih@gmail.com)
@@ -34,43 +34,20 @@ Specializing in production-scale ML systems, generative AI, and MLOps infrastruc
 
 ## 🏆 Featured Projects
 
-### 🎯 [Insurance Obstacle Detection](https://github.com/fbpaul/obstacle_detection_project)
+### [Insurance Obstacle Detection](https://github.com/fbpaul/obstacle_detection_project)
 Semantic Chunking + BERT for telemarketing analysis • 10k+ calls processed
 
-### 🎙️ [Realtime Dialogue Bot](https://github.com/fbpaul/realtime-dialogue-bot)  
+### [Realtime Dialogue Bot](https://github.com/fbpaul/realtime-dialogue-bot)  
 STT + TTS + LLM voice AI system • Real-time speech processing
 
-### 📈 [Store Sales Forecasting](https://github.com/fbpaul/Store-Sales-Time-Series-Forecasting)
+### [Store Sales Forecasting](https://github.com/fbpaul/Store-Sales-Time-Series-Forecasting)
 Kaggle 53rd/474 • Fubon MA Selection project • Time series ML
 
-### 🎤 [Streaming STT System](https://github.com/fbpaul/streaming_stt)
+### [Streaming STT System](https://github.com/fbpaul/streaming_stt)
 Real-time speech-to-text • 500ms processing • Speaker diarization  
 
-### 🤖 [GenDanAI-Sagemaker](https://github.com/fbpaul/GenDanAI-Sagemaker)
+### [GenDanAI-Sagemaker](https://github.com/fbpaul/GenDanAI-Sagemaker)
 AWS Bedrock sales chatbot • 3rd Place Taiwan GenAI Hackathon
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fbpaul&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fbpaul&layout=compact&theme=default&hide_border=true)
-
-</div>
-
----
-
-## 💼 Experience & Awards
-
-**Fubon Financial Holdings** *(Data Scientist, 2023-Present)*  
-MLOps platform • AI compliance • Insurance QA automation • 100% productivity boost
-
-**Awards**: 🥇 Fubon GenAI Hackathon • 🥉 Taiwan GenAI Hackathon • 🎯 Kaggle 53rd/474 • 🥇 AIoT Competition
-
-## 🎓 Education
-**M.S. Agricultural Economics** - National Taiwan University | **B.S. Accounting/Sociology** - NCCU
 
 ---
 
